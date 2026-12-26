@@ -14,7 +14,7 @@ using UnityEngine.Networking;
 
 namespace CustomAudio
 {
-    [BepInPlugin("aedenthorn.CustomAudio", ModName, "1.5.12")]
+    [BepInPlugin("aedenthorn.CustomAudio", ModName, "1.5.13")]
     public class BepInExPlugin : BaseUnityPlugin
     {
         public static ConfigEntry<bool> isDebug;
