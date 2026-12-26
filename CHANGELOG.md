@@ -1,3 +1,4 @@
+- 1.5.14: Location music now defaults to its original volume (LocationVol = 1.0). Existing settings are retained. Added experimental background loading for Valheim 1.0.32. Set General > AsyncLoading to true and restart to try it. Synchronous loading remains the default. Music streaming stays enabled by default. Fixed package override order, playlist aliases, independent day and night ambient lists, and registration of late-loaded music. Added startup and playback diagnostics.
 - 1.5.13: Updated for Valheim 1.0.32. Music streams from disk by default and clips load in batches of four. Added preload timing and file-specific warnings. Fixed continuous music settings, missing location clips and the env command outside a world.
 - 1.5.12: update for 0.221.10
 - 1.5.9: update for bog witch

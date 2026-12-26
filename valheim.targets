@@ -5,9 +5,6 @@
     <TargetFramework>net480</TargetFramework>
     <Platforms>AnyCPU</Platforms>
     <PlatformTarget>AnyCPU</PlatformTarget>
-    <GamePath>
-      <!-- Set GamePath manually -->
-    </GamePath>
     <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
   </PropertyGroup>
   <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
@@ -47,7 +44,7 @@
   </Choose>
   <!-- Manual overrides -->
   <PropertyGroup>
-    <BepInExPath>$(AppData)\r2modmanPlus-local\Valheim\profiles\Default\BepInEx</BepInExPath>
+    <BepInExPath Condition="'$(BepInExPath)' == ''">$(AppData)\r2modmanPlus-local\Valheim\profiles\Default\BepInEx</BepInExPath>
     <ManagedDataPath>$(GamePath)\valheim_Data\Managed</ManagedDataPath>
     <UnityPath>$(GamePath)\valheim_Data\Managed</UnityPath>
   </PropertyGroup>
